@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rust Site</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    color: white;
+
+    background: url("photo.jpg") center/cover no-repeat fixed;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* текст */
+.text {
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+.text h1 {
+    font-size: 40px;
+    color: orange;
+}
+
+/* кнопка */
+.button {
+    background: rgba(20,20,20,0.9);
+    border: 2px solid orange;
+    padding: 20px 40px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+.button:hover {
+    background: orange;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* 📱 телефон */
+@media (max-width: 768px) {
+    .text h1 {
+        font-size: 28px;
+    }
+
+    .button {
+        padding: 15px 25px;
+        font-size: 18px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="text">
+        <h1>👋 Привіт!</h1>
+
+        <p>
+        Це сайт де будуть гайди для новачків у Rust.  
+        Після прочитання ти вже матимеш чіткий план як виживати,  
+        швидко отримувати зброю і розвиватись у вайпі.
+        </p>
+    </div>
+
+    <div class="button" onclick="location.href='guides.html'">
+        📚 Самі Гайди
+    </div>
+
+</div>
+
+</body>
+</html>
